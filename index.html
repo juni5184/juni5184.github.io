@@ -1,576 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <title>Junhee Park - CV</title>
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Juni Park - Website">
-    <meta name="author" content="Junhee Park">
-    <link rel="shortcut icon" href="assets/favicon.ico">
-
-    <link href='https://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic' rel='stylesheet'
-        type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
-
-    <!-- FontAwesome JS -->
-    <script defer src="assets/fontawesome/js/all.js"></script>
-
-    <!-- Global CSS -->
-    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
-
-    <!-- github calendar css -->
-    <!-- <link rel="stylesheet" href="assets/plugins/github-calendar/dist/github-calendar-responsive.css"> -->
-    <!-- github activity css -->
-    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/octicons/2.0.2/octicons.min.css"> -->
-    <!-- <link rel="stylesheet" href="assets/plugins/github-activity/src/github-activity.css"> -->
-
-    <!-- Theme CSS -->
-    <link id="theme-style" rel="stylesheet" href="assets/css/styles.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Junhee Park is a graduate researcher at Yonsei University’s CIPLAB working on long-video understanding and multimodal retrieval.">
+  <title>Junhee Park | Research</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="assets/css/research-home.css">
+  <script src="assets/js/research-home.js" defer></script>
 </head>
-
 <body>
-    <!-- ******HEADER****** -->
-    <header class="header">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col">
-                    <img class="profile-image img-fluid float-start rounded-circle" height="200" width="200"
-                        src="assets/images/juni_profile.jpg" alt="profile image" />
-                    <div class="profile-content">
-                        <h1 class="name">Junhee Park</h1>
-                        <h2 class="desc">AI research engineer</h2>
-                        <ul class="social list-inline">
-                            <li class="list-inline-item"><a
-                                    href="https://drive.google.com/file/d/1SsSCg0Cqc8-3c_3kAT0-awF3IJ3XC1V7/view?usp=sharing"
-                                    style="align-content: center;"><strong>CV</strong></a></li>
-                            <li class="list-inline-item"><a href="https://www.linkedin.com/in/juni-park"><i
-                                        class="fab fa-linkedin-in"></i></a></li>
-                            <li class="list-inline-item"><a href="https://github.com/juni5184"><i
-                                        class="fab fa-github-alt"></i></a></li>
-                            <li class="list-inline-item last-item"><a href="https://juni5184.tistory.com"><i
-                                        class="fas fa-blog"></i></a></li>
-                        </ul>
-                    </div><!--//profile-->
-                </div><!--//col-->
-                <div class="col-12 col-md-auto">
-                    <div class="dark-mode-switch d-flex">
-                        <div class="form-check form-switch mx-auto mx-md-0">
-                            <input type="checkbox" class="form-check-input me-2" id="darkSwitch" />
-                            <label class="custom-control-label" for="darkSwitch">Dark Mode</label>
-                        </div>
-                    </div><!--//dark-mode-switch-->
-                    <a class="btn btn-cta-primary" style="font-size: 0.9rem;" href="mailto:juni5184@yonsei.ac.kr"><i
-                            class="fas fa-paper-plane"></i> Contact Me</a>
-                </div><!--//col-->
-            </div><!--//row-->
-        </div><!--//container-->
-    </header><!--//header-->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Main navigation">
+      <a class="wordmark" href="index.html">Junhee Park</a>
+      <div class="nav-links">
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <button class="theme-toggle" type="button" aria-pressed="false" hidden>Dark mode</button>
+      </div>
+    </nav>
+  </header>
 
-    <div class="container sections-wrapper py-5">
-        <div class="row">
-            <div class="primary col-lg-8 col-12">
-                <section class="about section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">About Me</h2>
-                        <div class="content">
-                            <p class="text-lg" style="font-size: 1.1rem;"><strong>Research Interest: Egocentric
-                                    Streaming & Long Video
-                                    Understanding, Robot Vision</strong></p>
-                            <p class="text-lg leading-relaxed" style="font-size: 1.0rem;">My ultimate goal is to enable
-                                seamless and natural
-                                interaction between humans and robots,
-                                allowing robots to integrate smoothly into human society and provide meaningful
-                                assistance in everyday
-                                life.</p>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <div class="profile">
+        <img class="portrait" src="assets/images/juni-portrait.webp" alt="Junhee Park" width="464" height="464">
+        <ul class="profile-links" aria-label="Contact and profiles">
+          <li><a href="mailto:juni5184@yonsei.ac.kr" aria-label="Email" title="Email"><img src="assets/icons/envelope.svg" alt="" width="17" height="17"></a></li>
+          <li><a href="https://scholar.google.com/citations?user=CxNxSCEAAAAJ&amp;hl=ko" aria-label="Google Scholar" title="Google Scholar"><img src="assets/icons/google-scholar.svg" alt="" width="17" height="17"></a></li>
+          <li><a href="https://github.com/juni5184" aria-label="GitHub" title="GitHub"><img src="assets/icons/github.svg" alt="" width="17" height="17"></a></li>
+          <li><a href="https://www.linkedin.com/in/juni-park/" aria-label="LinkedIn" title="LinkedIn"><img src="assets/icons/linkedin-in.svg" alt="" width="17" height="17"></a></li>
+          <li><a href="https://x.com/juni_parkjunhee" aria-label="X" title="X"><img src="assets/icons/x-twitter.svg" alt="" width="17" height="17"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h1 id="name">Junhee Park</h1>
+        <p class="affiliation">Graduate Researcher at <a href="https://www.ciplab.kr/">CIPLAB</a>, Yonsei University</p>
+        <p>I’m a graduate student in artificial intelligence, advised by <a href="https://www.ciplab.kr/members/professor">Prof. Seon Joo Kim</a>. I study how multimodal models can find and use the moments that matter in long videos. My current work focuses on efficient retrieval for long-video question answering.</p>
+        <p>I’m also interested in egocentric video and robot vision, especially how systems can use visual context to help people navigate and interact with their surroundings.</p>
+      </div>
+    </section>
 
-                        </div><!--//content-->
-                    </div><!--//section-inner-->
-                </section><!--//section-->
+    <section class="section" aria-labelledby="news">
+      <h2 id="news">News</h2>
+      <ul class="timeline news-list">
+        <li>
+          <time datetime="2026-05">May 2026</time>
+          <span><a href="https://ieeexplore.ieee.org/document/11626805/">XNav-Pipe</a> was accepted to <strong>UR 2026</strong>.</span>
+        </li>
+        <li>
+          <time datetime="2026-04">Apr 2026</time>
+          <span><a href="https://aclanthology.org/2026.acl-long.251/">GuideDog</a> was accepted to <strong>ACL 2026</strong>.</span>
+        </li>
+      </ul>
+    </section>
 
-                <section class="latest section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Publication</h2>
-                        <div class="content">
+    <section class="section" aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <ol class="publications">
+        <li>
+          <article class="publication publication-pending" id="new-paper">
+            <h3>TBD</h3>
+          </article>
+        </li>
+        <li>
+          <article class="publication" id="guidedog">
+            <div class="paper-media">
+              <span class="venue-tag" aria-hidden="true">ACL</span>
+              <a class="paper-image" href="https://jun297.github.io/GuideDog/" aria-label="GuideDog project page">
+                <img src="assets/images/projects/guidedog.png" alt="GuideDog research overview" width="933" height="686" loading="lazy">
+              </a>
+            </div>
+            <div>
+              <h3><a href="https://aclanthology.org/2026.acl-long.251/">GuideDog: A Real-World Egocentric Multimodal Dataset for Blind and Low-Vision Accessibility-Aware Guidance</a></h3>
+              <p class="authors">Junhyeok Kim*, Jaewoo Park*, <strong>Junhee Park</strong>, Sangeyl Lee, Jiwan Chung, Jisung Kim, Ji Hoon Joung, Youngjae Yu</p>
+              <p class="venue">Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, 2026</p>
+              <ul class="link-list" aria-label="GuideDog resources">
+                <li><a href="https://aclanthology.org/2026.acl-long.251/">Paper</a></li>
+                <li><a href="https://jun297.github.io/GuideDog/">Project Page</a></li>
+                <li><a href="https://github.com/jun297/GuideDog">Code</a></li>
+                <li><a href="https://huggingface.co/datasets/kjunh/GuideDog">Data</a></li>
+                <li><a href="https://aclanthology.org/2026.acl-long.251.bib">BibTeX</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="publication" id="xnav-pipe">
+            <div class="paper-media">
+              <span class="venue-tag" aria-hidden="true">UR</span>
+              <a class="paper-image" href="https://doi.org/10.1109/UR69537.2026.11626805" aria-label="XNav-Pipe paper">
+                <img src="assets/images/projects/xpipe.png" alt="XNav-Pipe research overview" width="491" height="435" loading="lazy">
+              </a>
+            </div>
+            <div>
+              <h3><a href="https://doi.org/10.1109/UR69537.2026.11626805">XNav-Pipe: Cross-Platform Robot Navigation Data Generation Pipeline</a></h3>
+              <p class="authors">Sungwoong Kim, Minseo Kim, Siyeol Kim, <strong>Junhee Park</strong>, Youngjae Yu</p>
+              <p class="venue">23rd International Conference on Ubiquitous Robots, 2026</p>
+              <ul class="link-list" aria-label="XNav-Pipe resources">
+                <li><a href="https://doi.org/10.1109/UR69537.2026.11626805">Paper</a></li>
+              </ul>
+            </div>
+          </article>
+        </li>
+      </ol>
+      <p class="footnote">* Equal contribution.</p>
+    </section>
 
-                            <!-- <div class="item featured text-center">
-                                
-                                <div class="featured-image has-ribbon">
-                                    <a href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/launch-bootstrap-4-template-for-saas-businesses/" target="_blank">
-                                    <img class="img-fluid project-image rounded shadow-sm" src="assets/images/projects/project-featured.jpg" alt="project name" />
-                                    </a>
-                                    <div class="ribbon">
-                                        <div class="text">New</div>
-                                    </div>
-                                </div>
-                                
-                                <div class="desc text-start">                                    
-                                    <p>You can promote your main project here. Suspendisse in tellus dolor. Vivamus a tortor eu turpis pharetra consequat quis non metus. Aliquam aliquam, orci eu suscipit pellentesque, mauris dui tincidunt enim, eget iaculis ante dolor non turpis. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
-                                </div>         
-                                <a class="btn btn-cta-secondary" href="https://themes.3rdwavemedia.com/bootstrap-templates/startup/launch-bootstrap-4-template-for-saas-businesses/" target="_blank"><i class="fas fa-thumbs-up"></i> Back my project</a>                 
-                            </div>
-                            <hr class="divider" />
-                             -->
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href="#" target="_blank">
-                                    <img class="img-fluid project-image rounded shadow-sm"
-                                        src="assets/images/projects/guidedog.png" alt="GuideDog" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h2 class="title highlight">ACL 2026 Main Conference</h2>
-                                    <h3 class="title"><a href="https://arxiv.org/abs/2503.12844"
-                                            target="_blank">GuideDog: A Real-World Egocentric Multimodal Dataset for
-                                            Blind and Low-Vision Accessibility-Aware Guidance</a></h3>
-                                    <p class="mb-2">Junhyeok Kim*, Jaewoo Park*, <strong>Junhee Park</strong>, Sangeyl
-                                        Lee, Jiwan Chung,
-                                        Jisung Kim, Ji Hoon Joung and Youngjae Yu.(2025)</p>
-                                    <p class="mb-2" style="font-size: small;">We introduce GuideDog, a novel multimodal
-                                        egocentric accessibility-aware guide dataset containing 22K image description
-                                        pairs (including 2K human-annotated pairs) that capture diverse real-world
-                                        scenes from the viewpoint of a pedestrian.</p>
-                                    <p><a class="more-link" href="https://jun297.github.io/GuideDog/" target="_blank"><i
-                                                class="fas fa-globe"></i>Project Page</a>
-                                        <a class="more-link" href="https://arxiv.org/abs/2503.12844" target="_blank"><i
-                                                class="fas fa-external-link-alt"></i>arXiv:2503.12844</a>
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href="#" target="_blank">
-                                    <img class="img-fluid project-image rounded shadow-sm"
-                                        src="assets/images/projects/xpipe.png" alt="Xpipe" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h2 class="title highlight">UR 2026</h2>
-                                    <h3 class="title"><a href="https://ieeexplore.ieee.org/abstract/document/11626805" target="_blank">XNav-Pipe: Cross-Platform Robot
-                                            Navigation Data Generation Pipeline</a></h3>
-                                    <p class="mb-2">Sungwoong Kim, Minseo Kim, <strong>Junhee Park</strong>, Siyeol Kim,
-                                        Jihwan Yu and Youngjae Yu.(2025)</p>
-                                    <p class="mb-2" style="font-size: small;">XNav-Pipe, a 2-staged synthetic data
-                                        generation framework that expands specific-robot driving datasets to
-                                        general-purpose navigation across robot types. In Stage 1, we imitate prior
-                                        wheeled-robot driving behaviors using lightweight PPO agents to re-generate data
-                                        on novel platforms. In Stage 2, we leverage commonsense-aware VLMs to synthesize
-                                        new navigation behaviors from given instructions and trajectories. Our
-                                        framework, built on NVIDIA Isaac Lab, allows scalable and diverse simulation of
-                                        robot navigation across morphologies.</p>
-                                    <!-- <p><a class="more-link" href="#"><i
-                                                class="fas fa-external-link-alt"></i>Under review</a></p> -->
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                </section>
-                <section class="experience section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Work Experience</h2>
-                        <div class="content">
-                            <h5><span class="place">Computational Intelligence & Photography Lab </span><span
-                                    class="place" style="font-weight:100">| Advisor: Seonjoo Kim</span> </h5>
-                            <div class="item">
-                                <h3 class="title">Graduate Researcher - <span class="year">(Sep. 2025 – Present)</span>
-                                </h3>
-                            </div>
-                            <h5><span class="place">Multimodal Intelligence Research Lab </span><span class="place"
-                                    style="font-weight:100">| Advisor: Youngjae Yu</span> </h5>
-                            <div class="item">
-                                <h3 class="title">Research Intern - <span class="year">(Dec. 2024 – August. 2025)</span>
-                                </h3>
-                                <p><strong>GuideDog: A Real-World Multimodal Dataset for Blind and Low-Vision
-                                        Accessibility-Aware Guidance</strong><br>
-                                    Junhyeok Kim, Jaewoo Park, <strong>Junhee Park</strong>, Sanyeol Lee, Jiwan Chung
-                                </p>
-                                <ul>
-                                    <li>Distilled global BLV association guidelines into a structured, machine-readable
-                                        format for VLM integration.</li>
-                                    <li> Built and managed Label Studio pipelines for high-quality description
-                                        generation,
-                                        including IAA validation.</li>
-                                </ul>
-                                <p><strong>XNav-Pipe: Cross-Platform Robot
-                                        Navigation Data Generation Pipeline</strong><br>
-                                    Sungwoong Kim, Minseo Kim, <strong>Junhee Park</strong>, Siyeol Kim, Jihwan Yu</p>
-                                <ul>
-                                    <li>
-                                        Reconstructed the CANVAS (previous work) VLA pipeline and redesigned the
-                                        architecture based on Qwen2.5-VL.
-                                    </li>
-                                    <li> Integrated real-time communication with Unitree Go2 via ROS2 topics, using
-                                        camera and sensor (coordinate) inputs for multimodal processing. </li>
-                                </ul>
-                            </div>
-                            <hr><br>
-
-                            <h5><a href="https://xl8.ai/">XL8.ai</a> <span class="place" style="font-weight:100"> | U.S.
-                                    Headquarter</span> </h5>
-                            <div class="item">
-                                <h3 class="title">AI Research Intern - <span class="year">(Oct. 2023 – Apr. 2024)</span>
-                                </h3>
-                                <p><strong>AI-driven media localization with context-aware translations</strong></p>
-                                <ul>
-                                    <li>Optimized ParaCrawl Dataset: Filtered high-quality translation data using LaBSE
-                                        with language-specific thresholds, automating the process and uploading to AWS
-                                        S3.</li>
-                                    <li>Enhanced Translation Accuracy: Improved translation accuracy for German,
-                                        Portuguese, and Vietnamese by incorporating number word augmentation and adding
-                                        targeted test cases.</li>
-                                    <li>Integrated Translation Evaluation: Combined translation codes from XL8, Google,
-                                        and DeepL, evaluating with BLEU, COMET, and MetricX23.</li>
-                                    <li>Developed Transliteration Module: Integrated English-to-Korean and Japanese
-                                        transliteration modules based on comparative analysis.</li>
-                                </ul>
-                            </div>
-
-                            <hr><br>
-
-                            <h5><span class="place">RealSmart Corporation</span></h5>
-                            <div class="item">
-                                <h3 class="title">Software Engineer - <span class="year">(Nov. 2020 – Dec. 2021)</span>
-                                </h3>
-                                <p><strong>OMR-based testing, survey analysis, and smart tools for education and
-                                        business</strong></p>
-                                <ul>
-                                    <li>Developed the WordTEST Android app using JAVA and MSSQL with optimized DB
-                                        performance.</li>
-                                    <li>Managed and maintained 90+ MSSQL databases, performing performance tuning,
-                                        backups, and security operations.</li>
-                                    <li>Refined a VSTO-based reporting program widely adopted in education and
-                                        enterprise
-                                        sectors.</li>
-                                    <li>Enhanced a Windows application used by 500+ academies, 200+ universities, and
-                                        300+
-                                        companies including Samsung and Seoul National University.</li>
-                                </ul>
-                            </div>
-
-                        </div><!--//content-->
-                    </div><!--//section-inner-->
-                </section><!--//section-->
-
-
-                <section class="projects section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Projects</h2>
-                        <div class="content">
-
-                            <div class="item">
-                                <h3 class="title">
-                                    GemmaPaperQA - Google Machine Learning Bootcamp
-                                    <a href="https://huggingface.co/halyn/gemma2-2b-it-finetuned-paperqa"
-                                        target="_blank">
-                                        <span class="badge badge-theme">Hugging Face</span>
-                                    </a>
-                                </h3>
-                                <p class="summary">Jul. 2024 – Oct. 2024</p>
-                                <ul>
-                                    <li>Developed a QA system for academic papers using the Gemma2 open-source
-                                        model and LangChain.</li>
-                                    <li>Fine-tuned the model with LoRA to significantly improve performance.</li>
-                                </ul>
-                            </div>
-
-                            <div class="item">
-                                <h3 class="title">ISIC 2024: Skin Cancer Detection with 3D-TBP - Kaggle</h3>
-                                <p class="summary">Aug. 2024 – Oct. 2024</p>
-                                <ul>
-                                    <li>Developed a skin cancer detection model from 3D body images using an ensemble of
-                                        LGBM, XGBoost, and CatBoost.</li>
-                                    <li>Achieved Top 15% performance in the competition.</li>
-                                </ul>
-                            </div>
-
-                            <div class="item">
-                                <h3 class="title">MATEY (Friend matching app for co-purchase) - Silicon Valley Bootcamp
-                                </h3>
-                                <p class="summary">San Francisco, CA | Jun. 2023 – Sep. 2023</p>
-                                <ul>
-                                    <li>Presented the project at Google’s San Francisco office and won <strong>1st
-                                            place</strong> among participating bootcamp teams.</li>
-                                    <li>Led a team of six engineers to develop a friend-matching app based on shared
-                                        purchasing preferences.</li>
-                                    <li>Developed a user similarity algorithm using Word2Vec and created visual designs
-                                        using the generative AI tool Midjourney.</li>
-                                </ul>
-                            </div>
-
-                            <div class="item">
-                                <h3 class="title">Deepfake Detection Challenge - Kaggle</h3>
-                                <p class="summary">Jan. 2020 – Mar. 2020</p>
-                                <ul>
-                                    <li>Developed a deepfake detection model using Tensorflow and Pytorch, integrating
-                                        CNN
-                                        and RNN models.</li>
-                                    <li>Improved model performance by 52.3%, managing a team of 7 engineers.</li>
-                                </ul>
-                            </div>
-
-                            <div class="item">
-                                <h3 class="title">
-                                    Benchmarking CNN Models for Image Classification Performance
-                                    <a href="https://docs.google.com/presentation/d/1-pY5OLVmPyES83dIccfho1gL5vlFE2Gh971OejTv5AE/edit?usp=sharing"
-                                        target="_blank">
-                                        <span class="badge badge-theme">Benchmark</span>
-                                    </a>
-                                </h3>
-                                <p class="summary">Nov. 2018 – Apr. 2019</p>
-                                <ul>
-                                    <li>Evaluated 13 CNN models for image classification, achieving a 97.7% accuracy
-                                        with
-                                        ResNet-152.</li>
-                                </ul>
-                            </div>
-
-                            <div class="item">
-                                <h3 class="title">Oneday Voca - English Vocabulary Learning App (Android)</h3>
-                                <p class="summary">Jul. 2018 – Oct. 2018</p>
-                                <ul>
-                                    <li>Developed an English vocabulary app with OCR using OpenCV and Vision API.</li>
-                                    <li>Built end-to-end server infrastructure on AWS EC2, Apache, PHP, MySQL, and
-                                        Linux.</li>
-                                </ul>
-                            </div>
-
-                            <!-- <a class="btn btn-cta-secondary" href="#">More on GitHub <i class="fas fa-chevron-right pt-1"></i></a> -->
-                        </div><!--//content-->
-                    </div><!--//section-inner-->
-                </section><!--//section-->
-
-            </div><!--//primary-->
-            <div class="secondary col-lg-4 col-12">
-                <aside class="info aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading sr-only">Basic Information</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li><i class="fas fa-graduation-cap" style="width: 16px;"></i><span
-                                        class="sr-only">Lab:</span><a href="https://www.ciplab.kr/">CIPLAB</a>, Yonsei
-                                    University</li>
-                                <li><i class="fas fa-envelope" style="width: 16px;"></i><span
-                                        class="sr-only">Email:</span><a href="#">juni5184@yonsei.ac.kr</a></li>
-                                <li><i class="fas fa-map-marker-alt" style="width: 16px;"></i><span
-                                        class="sr-only">Location:</span>Seoul, South Korea</li>
-
-                                <!-- <li><i class="fas fa-link"></i><span class="sr-only">Website:</span><a href="#">https://www.website.com</a></li> -->
-                            </ul>
-                        </div>
-                    </div>
-                </aside>
-
-                <aside class="education aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Education</h2>
-                        <div class="content">
-                            <div class="item">
-                                <h3 class="title"><i class="fas fa-graduation-cap"></i> M.S./Ph.D in Artificial
-                                    Intelligence</h3>
-                                <h4 class="university">Yonsei University<span class="year"> (2025.3-Present)</span>
-                                </h4>
-                            </div><!--//item-->
-                            <div class="item">
-                                <h3 class="title"><i class="fas fa-graduation-cap"></i> B.S. in Applied Software
-                                    Engineering</h3>
-                                <h4 class="university">Hanyang Cyber University <span class="year">
-                                        (2020.3-2024.2)</span></h4>
-                            </div><!--//item-->
-                        </div><!--//content-->
-                    </div><!--//section-inner-->
-                </aside><!--//section-->
-
-                <!-- <aside class="skills aside section"> -->
-                <!-- <div class="section-inner shadow-sm rounded"> -->
-                <!-- <h2 class="heading">Skills</h2>
-                        <div class="content"> -->
-                <!-- <p class="intro">
-                                    Intro about your skills goes here. Keep the list lean and only show your primary
-                                    skillset. You can always provide a link to your Linkedin or Github profile so people can
-                                    get more info there.</p> -->
-
-                <!-- <div class="skillset">
-
-                                <div class="item">
-                                    <h3 class="level-title">Python &amp; PyTorch
-                                        <span class="level-label" data-bs-toggle="tooltip" data-bs-placement="left"
-                                            title="Used extensively in robotics and AI research. Experienced in deep learning, reinforcement learning, and dataset preprocessing.">
-                                            <i class="fas fa-info-circle"></i>Expert</span>
-                                    </h3>
-                                    <div class="level-bar progress">
-                                        <div class="progress-bar level-bar-inner" role="progressbar" style="width: 95%"
-                                            aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-
-                                <div class="item">
-                                    <h3 class="level-title">Linux
-                                        <span class="level-label" data-bs-toggle="tooltip" data-bs-placement="left"
-                                            title="Developed real-time quadruped robot systems with ROS2 and C++. Familiar with sensor integration, motion control, and DDS-based pub-sub.">
-                                            <i class="fas fa-info-circle"></i>Advanced</span>
-                                    </h3>
-                                    <div class="level-bar progress">
-                                        <div class="progress-bar level-bar-inner" role="progressbar" style="width: 92%"
-                                            aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-
-                                <div class="item">
-                                    <h3 class="level-title">Vision-Language Models
-                                        <span class="level-label" data-bs-toggle="tooltip" data-bs-placement="left"
-                                            title="Applied VLMs for robotic navigation and human interaction. Familiar with models like BLIP-2, Qwen-VL, and Video-LLaMA.">
-                                            <i class="fas fa-info-circle"></i>Advanced</span>
-                                    </h3>
-                                    <div class="level-bar progress">
-                                        <div class="progress-bar level-bar-inner" role="progressbar" style="width: 88%"
-                                            aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-
-                                <div class="item">
-                                    <h3 class="level-title">Figma, HTML5, CSS3
-                                        <span class="level-label" data-bs-toggle="tooltip" data-bs-placement="left"
-                                            title="Built interactive UIs for research tools and visualization dashboards using React, HTML5, and MUI.">
-                                            <i class="fas fa-info-circle"></i>Proficient</span>
-                                    </h3>
-                                    <div class="level-bar progress">
-                                        <div class="progress-bar level-bar-inner" role="progressbar" style="width: 85%"
-                                            aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-
-                                <div class="item">
-                                    <h3 class="level-title">ROS2 &amp; C++
-                                        <span class="level-label" data-bs-toggle="tooltip" data-bs-placement="left"
-                                            title="Experienced in Linux-based robot development and using embedded devices (Jetson, Realsense, etc). Comfortable with system debugging.">
-                                            <i class="fas fa-info-circle"></i>Proficient</span>
-                                    </h3>
-                                    <div class="level-bar progress">
-                                        <div class="progress-bar level-bar-inner" role="progressbar" style="width: 82%"
-                                            aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-
-                            </div> -->
-                <!-- <p><a class="more-link" href="#"><i class="fas fa-external-link-alt"></i>More on
-                                    GitHub</a></p> -->
-                <!-- </div> -->
-                <!-- </div> -->
-                <!-- </div> -->
-                <!-- </aside> -->
-
-                <!-- <aside class="testimonials aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Testimonials</h2>
-                        <div class="content">
-                            <div class="item">
-                                <blockquote class="quote">                                  
-                                    <p><i class="fas fa-quote-left"></i>James is an excellent software engineer and he is passionate about what he does. You can totally count on him to deliver your projects!</p>
-                                </blockquote>                
-                                <p class="source"><span class="name">Tim Adams</span><br /><span class="title">Curabitur commodo</span></p>                                                             
-                            </div>
-                            
-                            <p><a class="more-link" href="#"><i class="fas fa-external-link-alt"></i>More on Linkedin</a></p> 
-                            
-                        </div>
-                    </div>
-                </aside> -->
-
-
-                <aside class="languages aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Languages</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li class="item">
-                                    <span class="title"><strong>Korean:</strong></span>
-                                    <span class="level">Native <br class="visible-xs" /><i class="fas fa-star"></i>
-                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
-                                            class="fas fa-star"></i>
-                                        <i class="fas fa-star"></i> </span>
-                                </li><!--//item-->
-                                <li class="item">
-                                    <span class="title"><strong>English:</strong></span>
-                                    <span class="level">Proficient<br class="visible-sm visible-xs" /><i
-                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
-                                            class="fas fa-star"></i>
-                                        <i class="fas fa-star"></i></span>
-                                </li><!--//item-->
-                            </ul>
-                        </div><!--//content-->
-                    </div><!--//section-inner-->
-                </aside><!--//section-->
-
-                <!-- <aside class="blog aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Latest Blog Posts</h2>
-                        <p>You can use Sascha Depold's <a href="https://github.com/sdepold/jquery-rss"
-                                target="_blank">Vanilla RSS plugin</a> to pull in your blog post feeds.</p>
-                        <div id="rss-feeds" class="content">
-
-                        </div>
-                    </div>
-                </aside> -->
-
-                <!-- <aside class="list conferences aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Conferences</h2>
-                        <div class="content">
-                            <ul class="list-unstyled">
-                                <li><i class="far fa-calendar-alt"></i> <a href="#" target="_blank">WWDC 2030</a> (San Francisco)</li>
-                                <li><i class="far fa-calendar-alt"></i> <a href="#">Hive</a> (Seattle)</li>
-                            </ul>
-                        </div>
-                    </div>
-                </aside> -->
-
-                <aside class="credits aside section">
-                    <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Certificates</h2>
-                        <div class="content">
-                            <ul class="list-unstyled mb-1">
-                                <li><a href="https://drive.google.com/file/d/1voqPcxudoRwtUnT2lQ346JWVlm4Vd7yG/view?usp=sharing"
-                                        target="_blank"><i class="fas fa-external-link-alt"></i>USC Summer Program
-                                        Certificate</a></li>
-                                <li><a href="https://www.coursera.org/account/accomplishments/specialization/53RQX3P4TT08"
-                                        target="_blank"><i class="fas fa-external-link-alt"></i>Deep Learning
-                                        Specialization</a></li>
-                                <li><a href="https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/OEx3M3FkMXd6RUJsd014OXBwZkJoUT09"
-                                        target="_blank"><i class="fas fa-external-link-alt"></i>AICE(AI Certificate for
-                                        Everyone) - Associate</a></li>
-                                <li><a href="https://www.credential.net/78d45d3e-e3b7-4d2e-b6ae-5eef5c4e4952#acc.vHS54zjw"
-                                        target="_blank"><i class="fas fa-external-link-alt"></i>Tensorflow Developer
-                                        Certificate</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </aside>
-
-            </div><!--//secondary-->
-        </div><!--//row-->
-    </div><!--//masonry-->
-
-    <!-- ******FOOTER****** -->
-    <footer class="footer">
-        <div class="container text-center">
-            <!--/* This template is free as long as you keep the attribution link below. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-            <small class="copyright">Designed with <span class="sr-only">love</span><i class="fas fa-heart"></i> by <a
-                    href="https://themes.3rdwavemedia.com" target="_blank">Xiaoying Riley</a> for developers</small>
-        </div><!--//container-->
-    </footer><!--//footer-->
-
-    <!-- Javascript -->
-    <script type="text/javascript" src="assets/plugins/popper.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/vanilla-rss/dist/rss.global.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/dark-mode-switch/dark-mode-switch.min.js"></script>
-    <!-- github calendar plugin -->
-    <!-- <script type="text/javascript" src="assets/plugins/github-calendar/dist/github-calendar.min.js"></script> -->
-    <!-- github activity plugin -->
-    <!-- <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/mustache.js/0.7.2/mustache.min.js"></script> -->
-    <!-- <script type="text/javascript" src="assets/plugins/github-activity/src/github-activity.js"></script> -->
-    <!-- custom js -->
-    <!-- <script type="text/javascript" src="assets/js/main.js"></script>             -->
+    <section class="section" aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <ul class="timeline">
+        <li>
+          <span class="period">Sep 2025 – Present</span>
+          <div><strong>Graduate Researcher</strong> at Computational Intelligence &amp; Photography Lab, Yonsei University</div>
+        </li>
+        <li>
+          <span class="period">Dec 2024 – Aug 2025</span>
+          <div><strong>Research Intern</strong> at Multimodal Intelligence Research Lab</div>
+        </li>
+        <li>
+          <span class="period">Oct 2023 – Apr 2024</span>
+          <div><strong>AI Research Intern</strong> at <a href="https://xl8.ai/">XL8.ai</a></div>
+        </li>
+        <li>
+          <span class="period">Nov 2020 – Dec 2021</span>
+          <div><strong>Software Engineer</strong> at RealSmart Corporation</div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <p><a href="mailto:juni5184@yonsei.ac.kr">juni5184@yonsei.ac.kr</a></p>
+  </footer>
 </body>
-
 </html>
